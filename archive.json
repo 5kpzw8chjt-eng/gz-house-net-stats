@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "https://zfcj.gz.gov.cn/zfcj/fyxx/fdcxmxx/",
-    "updated": "2026-12-15T20:07:10.144068",
+    "updated": "2026-12-16T12:11:02.016675",
     "fetched_date": "2026-12-16"
   },
   "records": {
@@ -37693,16 +37693,16 @@
             "developer": "广州万瑜房地产有限公司",
             "address": "番禺区石壁街石兴大道南460号A3栋",
             "total": 182,
-            "signed": 116,
-            "remaining": 66,
-            "rate": 0.637363
+            "signed": 117,
+            "remaining": 65,
+            "rate": 0.642857
           }
         ],
         "summary": {
           "total": 1171,
-          "signed": 897,
-          "remaining": 274,
-          "rate": 0.766012,
+          "signed": 898,
+          "remaining": 273,
+          "rate": 0.766866,
           "count": 7
         }
       },
@@ -37714,16 +37714,16 @@
             "developer": "广州利合房地产开发有限公司",
             "address": "番禺区石碁镇",
             "total": 924,
-            "signed": 343,
-            "remaining": 581,
-            "rate": 0.371212
+            "signed": 344,
+            "remaining": 580,
+            "rate": 0.372294
           }
         ],
         "summary": {
           "total": 924,
-          "signed": 343,
-          "remaining": 581,
-          "rate": 0.371212,
+          "signed": 344,
+          "remaining": 580,
+          "rate": 0.372294,
           "count": 1
         }
       }
